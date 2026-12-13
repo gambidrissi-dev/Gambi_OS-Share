@@ -5,6 +5,21 @@
     <link>https://github.com/gambidrissi-dev/Gambi_OS-Share</link>
     <description>Mises à jour de Gambi_OS</description>
     <item>
+      <title>Version 2.2.0</title>
+      <description><![CDATA[
+<h3>Encoche ou barre de menu : un seul choix, ici</h3>
+<p>- Gambi_OS bascule Notch et Dock ensemble. - Gambi_OS, Notch et Dock sont en tête de la liste.</p>
+      ]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:29:08 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/Gambi_OS-Share/releases/download/v2.2.0/Gambi_OS-2.2.0.zip"
+                 sparkle:edSignature="WsUaJM8gjraafpXV08/JZ04ugyF68oHByKrbJsNSQhz7bL/rsCJ7vgiz980rMmRNNkydz5O4eMhDcY076cMkCg=="
+                 length="1433898"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 2.1.1</title>
       <description><![CDATA[
 <h3>Gambi_OS ne propose plus Halo : il rejoint la suite Collectif Cobalt</h3>
