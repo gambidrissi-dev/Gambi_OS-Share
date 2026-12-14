@@ -5,6 +5,20 @@
     <link>https://github.com/gambidrissi-dev/Gambi_OS-Share</link>
     <description>Mises à jour de Gambi_OS</description>
     <item>
+      <title>Version 4.0.0</title>
+      <description><![CDATA[
+<h3>Une seule icône, qui ouvre des réglages façon Réglages Système ; plus d'installation d'autres apps</h3>
+      ]]></description>
+      <pubDate>Mon, 14 Dec 2026 19:09:23 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>4.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/Gambi_OS-Share/releases/download/v4.0.0/Gambi_OS-4.0.0.zip"
+                 sparkle:edSignature="Q+svfYPivOuJtDH5GB3q4EejV4fR2YvDiY77UN4Ly81UH6mDum+0O+MWvju83GbPdORMVqOuPNPTAlnfZBzeBg=="
+                 length="10274184"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 2.2.0</title>
       <description><![CDATA[
 <h3>Encoche ou barre de menu : un seul choix, ici</h3>
