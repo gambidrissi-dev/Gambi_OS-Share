@@ -5,6 +5,22 @@
     <link>https://github.com/gambidrissi-dev/Gambi_OS-Share</link>
     <description>Mises à jour de Gambi_OS</description>
     <item>
+      <title>Version 4.3.0</title>
+      <description><![CDATA[
+<h3>Gambi_OS 4.3.0 : la Recherche de l'île en cuisine, à la maison et au calendrier ; des menus plus sûrs</h3>
+<p>Recherche - La cuisine : « 250 g farine pour 4 pers -&gt; 7 pers », « 3 cuillères à soupe de farine en g », « 15 g sucre en cuillères à soupe », « 1 cup de farine », « 1 verre en ml », « poulet 1,8 kg » (temps de cuisson), « oeuf mollet ». - La maison : « loyer 850 € par an » (l'année d'un loyer mensuel), « loyer 850 € + 120 € charges », « 2 kW 3h à 0,25 € », « tv 100W 5h par jour », « angle 22 degrés en pourcentage ». - L'argent et les papiers : « impôt 60000 couple 2 enfants » (barème 2026), « auto entrepreneur 3000 ca », « 200 par mois pendant 10 ans à 3% », « frais de notaire 250000 », « indemnité rupture conventionnelle 3000 brut 8 ans », « congés payés 8 mois », « capacité d'emprunt 4000 net », « 15/01/2027 - 17/12/2026 » (en jours). - Le salaire dit court : « 3000 brut », « 35k brut en net », « 45000 brut an en net » (avec le mois), « prime 1000 brut net » ; « 10 heures sup à 15 € » (+25 % puis +50 %) ; « 39h par semaine », « 1607 h en jours de 7h ». - L'argent dit court : « 200 + tva », « 1200 ttc ht », « 12000 km 5cv », « emprunt 250k 3.4 25 ans », « 120 entre 4 personnes », « paiement à 60 jours ». - Le temps : « 17h20 - 1h45 » retire (15 h 35) ; « quelle heure dans 3h45 », « dans 90 minutes », « 8h - 30 min », « depuis le 1/9/2019 », « 1/10/2026 + 100 jours », « J+10 ouvrés ». - Moins de réponses à tort : « cerfa 13406<i>15 », « réf 12</i>4 », « offre 3+1 », « ouvert 9h-19h » ne calculent plus rien. - Le calendrier : « semaine 10 2027 », « changement d'heure 2027 », « jour 100 de 2027 », « quelle heure dans 3h45 », « 0h10 - 30 min », « 15h paris new york », « ponts 2027 », « compte à rebours 6/2/2027 ».</p>
+<p>Menus de la barre - Un rendez-vous de demain dit « demain » - Les micros coupés le restent quand on branche des écouteurs - Machine, Disques et Batterie ne figent plus avec un disque réseau lent - Place reprend une mesure interrompue - « Garder le Mac éveillé » s'arrête à l'heure même après une veille - Un minuteur prolongé change de nom</p>
+      ]]></description>
+      <pubDate>Thu, 17 Dec 2026 09:23:33 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>4.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/gambidrissi-dev/Gambi_OS-Share/releases/download/v4.3.0/Gambi_OS-4.3.0.zip"
+                 sparkle:edSignature="LV0f7bWbkTojsiOwUF5zdyGkG+h5K5e62/vkRAkX6sH4PzwMX16zFFSKm5Coy9MlNszVF1droPx7z+/TfJZEAw=="
+                 length="11628667"
+                 type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 4.2.0</title>
       <description><![CDATA[
 <h3>Gambi_OS 4.2.0 : la Recherche de l'île comprend plus de questions</h3>
